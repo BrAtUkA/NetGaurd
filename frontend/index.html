@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="description" content="NetGuard - real-time network IDS console" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>NetGuard / IDS Console</title>
+    <script>
+      // Apply theme & accent before React renders to avoid flash.
+      try {
+        const t = localStorage.getItem('ng-theme');
+        if (t === 'light' || t === 'dark') {
+          document.documentElement.dataset.theme = t;
+        }
+        const accents = {
+          indigo: { a: 'oklch(0.58 0.13 255)', b: 'oklch(0.66 0.14 255)', s: 'oklch(0.95 0.03 255)', i: 'oklch(0.40 0.13 255)' },
+          teal:   { a: 'oklch(0.62 0.10 200)', b: 'oklch(0.70 0.11 200)', s: 'oklch(0.95 0.03 200)', i: 'oklch(0.42 0.10 200)' },
+          violet: { a: 'oklch(0.58 0.13 295)', b: 'oklch(0.66 0.14 295)', s: 'oklch(0.95 0.03 295)', i: 'oklch(0.40 0.13 295)' },
+          rose:   { a: 'oklch(0.62 0.13 15)',  b: 'oklch(0.70 0.14 15)',  s: 'oklch(0.95 0.03 15)',  i: 'oklch(0.42 0.13 15)' },
+        };
+        const accentsDark = {
+          indigo: { a: 'oklch(0.74 0.13 255)', b: 'oklch(0.82 0.14 255)', s: 'oklch(0.32 0.07 255 / 0.55)', i: 'oklch(0.84 0.13 255)' },
+          teal:   { a: 'oklch(0.78 0.10 200)', b: 'oklch(0.84 0.11 200)', s: 'oklch(0.34 0.05 200 / 0.55)', i: 'oklch(0.86 0.10 200)' },
+          violet: { a: 'oklch(0.74 0.13 295)', b: 'oklch(0.82 0.14 295)', s: 'oklch(0.32 0.07 295 / 0.55)', i: 'oklch(0.84 0.13 295)' },
+          rose:   { a: 'oklch(0.78 0.13 15)',  b: 'oklch(0.84 0.14 15)',  s: 'oklch(0.34 0.07 15 / 0.55)',  i: 'oklch(0.86 0.13 15)' },
+        };
+        const name = localStorage.getItem('ng-accent') || 'indigo';
+        const isDark = document.documentElement.dataset.theme === 'dark';
+        const pal = (isDark ? accentsDark : accents)[name] || (isDark ? accentsDark.indigo : accents.indigo);
+        document.documentElement.style.setProperty('--color-accent', pal.a);
+        document.documentElement.style.setProperty('--color-accent-bright', pal.b);
+        document.documentElement.style.setProperty('--color-accent-soft', pal.s);
+        document.documentElement.style.setProperty('--color-accent-ink', pal.i);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,121 @@
+{
+  "track": "D",
+  "trained_at": "2026-05-12T22:42:46",
+  "seed": 13,
+  "config": {
+    "seed": 13,
+    "test_size": 0.15,
+    "val_size": 0.15,
+    "max_per_attack_class": 25000,
+    "max_cicids_benign": 60000,
+    "drop_classes_below": 50,
+    "drop_active_idle": true,
+    "optuna_trials": 40,
+    "target_home_fp_strict": 0.001,
+    "target_home_fp_balanced": 0.005,
+    "target_home_fp_sensitive": 0.01,
+    "gate_v1_indist_f1": 0.9,
+    "gate_v2_2018_f1": 0.8,
+    "gate_v3_home_fp": 0.005,
+    "gate_v4_portscan_recall": 0.85,
+    "gate_v5_ddos_recall": 0.9,
+    "gate_v6_p99_ms": 60.0,
+    "gate_v7_ece": 0.1
+  },
+  "n_features": 71,
+  "n_classes": 8,
+  "classes": [
+    "BENIGN",
+    "Bot",
+    "BruteForce",
+    "DDoS",
+    "DoS",
+    "Infiltration",
+    "PortScan",
+    "WebAttack"
+  ],
+  "validation": {
+    "V1_indist_f1_macro_attacks": 0.9993526868484623,
+    "per_class_metrics": {
+      "Bot": {
+        "precision": 0.9984301412872841,
+        "recall": 0.9990182603573532,
+        "f1": 0.998724114240848,
+        "support": 5093
+      },
+      "BruteForce": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4969
+      },
+      "DDoS": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4926
+      },
+      "DoS": {
+        "precision": 0.9998003593531644,
+        "recall": 1.0,
+        "f1": 0.9999001697114904,
+        "support": 5008
+      },
+      "Infiltration": {
+        "precision": 0.9991969484039349,
+        "recall": 0.9979947864447564,
+        "f1": 0.9985955056179775,
+        "support": 4987
+      },
+      "PortScan": {
+        "precision": 0.9997983870967742,
+        "recall": 1.0,
+        "f1": 0.9998991833854219,
+        "support": 4959
+      },
+      "WebAttack": {
+        "precision": 0.9983498349834984,
+        "recall": 0.9983498349834984,
+        "f1": 0.9983498349834984,
+        "support": 606
+      }
+    },
+    "V2_2018_binary_f1": 1.0,
+    "V3_home_fp_rate": 0.0,
+    "V4_portscan_recall": 1.0,
+    "V5_ddos_recall": 1.0,
+    "V6_inference_p99_ms": 1.1396010029784518,
+    "V7_ece": 5.940252205406768e-06,
+    "validation_passed": true,
+    "validation_failures": []
+  },
+  "data_hashes": {
+    "data\\cicids2017\\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": "6ff1580f5f81c0ae",
+    "data\\cicids2017\\Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": "ca1824c51bfbb7b3",
+    "data\\cicids2017\\Friday-WorkingHours-Morning.pcap_ISCX.csv": "53a41c24d570ea83",
+    "data\\cicids2017\\Monday-WorkingHours.pcap_ISCX.csv": "852c4beb34eda186",
+    "data\\cicids2017\\Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": "6bcda3857c250467",
+    "data\\cicids2017\\Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": "d67066211fb1689c",
+    "data\\cicids2017\\Tuesday-WorkingHours.pcap_ISCX.csv": "52b8692ae8c7d2ed",
+    "data\\cicids2017\\Wednesday-workingHours.pcap_ISCX.csv": "893c27dc968bf7a8",
+    "data\\cicids2018\\02-14-2018.csv": "acff8bc61376ee03",
+    "data\\cicids2018\\02-15-2018.csv": "fa2947a8256d81ee",
+    "data\\cicids2018\\02-16-2018.csv": "1a4919faa0c49c7a",
+    "data\\cicids2018\\02-20-2018.csv": "7287a4d7740a1ddd",
+    "data\\cicids2018\\02-21-2018.csv": "a5f4a1c2689e0aa6",
+    "data\\cicids2018\\02-22-2018.csv": "da33c927018274f9",
+    "data\\cicids2018\\02-23-2018.csv": "d0a7f5059d9823b6",
+    "data\\cicids2018\\02-28-2018.csv": "f15e2a1230444605",
+    "data\\cicids2018\\03-01-2018.csv": "b0534c5d7d8b41e0",
+    "data\\cicids2018\\03-02-2018.csv": "d96f38e7496aba83",
+    "data\\home_capture\\20260511_184635_benign.csv": "53f108c89e586700",
+    "data\\home_capture\\20260512_163423_benign.csv": "9cc63777393fe290"
+  },
+  "model_versions": {
+    "xgboost": "2.1.4",
+    "sklearn": "1.8.0",
+    "numpy": "2.2.5",
+    "pandas": "2.2.3"
+  },
+  "comment": "Track D \u2014 production. Trained on CIC-IDS-2017 + 2018 + home benign with FlowContextTracker features."
+}

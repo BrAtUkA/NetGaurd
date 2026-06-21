@@ -1,0 +1,333 @@
+{
+  "feature_count": 69,
+  "models": {
+    "multiclass": {
+      "model": "xgboost.joblib",
+      "label": "Multi-class XGBoost",
+      "by_coverage_sum": {
+        "direct": 0.6491072069038637,
+        "plugin": 0.16800984484143555,
+        "computed": 0.13609693432226777,
+        "unavailable": 0.04211527016013861,
+        "approximated": 0.004670691501814872
+      },
+      "by_coverage_count": {
+        "direct": 40,
+        "plugin": 6,
+        "computed": 11,
+        "unavailable": 8,
+        "approximated": 4
+      },
+      "unavailable_total_importance": 0.04211527016013861,
+      "unavailable_pct_of_model": 4.2115,
+      "top_20_overall": [
+        {
+          "name": "Fwd Packet Length Max",
+          "imp": 0.11373281478881836,
+          "coverage": "direct"
+        },
+        {
+          "name": "Init_Win_bytes_backward",
+          "imp": 0.11008649319410324,
+          "coverage": "plugin"
+        },
+        {
+          "name": "Destination Port",
+          "imp": 0.10613905638456345,
+          "coverage": "direct"
+        },
+        {
+          "name": "Fwd Packet Length Std",
+          "imp": 0.05725744366645813,
+          "coverage": "direct"
+        },
+        {
+          "name": "Bwd Packets/s",
+          "imp": 0.05438034236431122,
+          "coverage": "computed"
+        },
+        {
+          "name": "ECE Flag Count",
+          "imp": 0.03750805929303169,
+          "coverage": "direct"
+        },
+        {
+          "name": "Init_Win_bytes_forward",
+          "imp": 0.03689846396446228,
+          "coverage": "plugin"
+        },
+        {
+          "name": "PSH Flag Count",
+          "imp": 0.03572550415992737,
+          "coverage": "direct"
+        },
+        {
+          "name": "Idle Min",
+          "imp": 0.032997604459524155,
+          "coverage": "unavailable"
+        },
+        {
+          "name": "RST Flag Count",
+          "imp": 0.03147395700216293,
+          "coverage": "direct"
+        },
+        {
+          "name": "Fwd Packet Length Mean",
+          "imp": 0.02900034934282303,
+          "coverage": "direct"
+        },
+        {
+          "name": "Packet Length Std",
+          "imp": 0.026861140504479408,
+          "coverage": "direct"
+        },
+        {
+          "name": "Bwd Packet Length Std",
+          "imp": 0.026194071397185326,
+          "coverage": "direct"
+        },
+        {
+          "name": "Min Packet Length",
+          "imp": 0.02548469975590706,
+          "coverage": "direct"
+        },
+        {
+          "name": "Bwd Packet Length Min",
+          "imp": 0.02431618981063366,
+          "coverage": "direct"
+        },
+        {
+          "name": "ACK Flag Count",
+          "imp": 0.02427922561764717,
+          "coverage": "direct"
+        },
+        {
+          "name": "Average Packet Size",
+          "imp": 0.020604349672794342,
+          "coverage": "computed"
+        },
+        {
+          "name": "Bwd IAT Max",
+          "imp": 0.019193394109606743,
+          "coverage": "direct"
+        },
+        {
+          "name": "Max Packet Length",
+          "imp": 0.01696009188890457,
+          "coverage": "direct"
+        },
+        {
+          "name": "Flow Packets/s",
+          "imp": 0.013603775762021542,
+          "coverage": "computed"
+        }
+      ],
+      "unavailable_features_ranked": [
+        {
+          "name": "Idle Min",
+          "importance": 0.032997604459524155,
+          "rank": 9
+        },
+        {
+          "name": "Active Max",
+          "importance": 0.0040132529102265835,
+          "rank": 38
+        },
+        {
+          "name": "Active Mean",
+          "importance": 0.0012254569446668029,
+          "rank": 49
+        },
+        {
+          "name": "Active Min",
+          "importance": 0.0011757254833355546,
+          "rank": 50
+        },
+        {
+          "name": "Idle Mean",
+          "importance": 0.0011179839493706822,
+          "rank": 51
+        },
+        {
+          "name": "Active Std",
+          "importance": 0.0005544618470594287,
+          "rank": 64
+        },
+        {
+          "name": "Idle Max",
+          "importance": 0.00053965556435287,
+          "rank": 65
+        },
+        {
+          "name": "Idle Std",
+          "importance": 0.0004911290016025305,
+          "rank": 69
+        }
+      ]
+    },
+    "binary": {
+      "model": "xgboost_binary.joblib",
+      "label": "Binary XGBoost",
+      "by_coverage_sum": {
+        "direct": 0.7514592268271372,
+        "computed": 0.1258181103039533,
+        "plugin": 0.10032403189688921,
+        "unavailable": 0.016928868601098657,
+        "approximated": 0.005469771451316774
+      },
+      "by_coverage_count": {
+        "direct": 40,
+        "computed": 11,
+        "plugin": 6,
+        "unavailable": 8,
+        "approximated": 4
+      },
+      "unavailable_total_importance": 0.016928868601098657,
+      "unavailable_pct_of_model": 1.6929,
+      "top_20_overall": [
+        {
+          "name": "PSH Flag Count",
+          "imp": 0.07178216427564621,
+          "coverage": "direct"
+        },
+        {
+          "name": "Packet Length Std",
+          "imp": 0.069027841091156,
+          "coverage": "direct"
+        },
+        {
+          "name": "Fwd Packet Length Max",
+          "imp": 0.06538921594619751,
+          "coverage": "direct"
+        },
+        {
+          "name": "Bwd Packet Length Min",
+          "imp": 0.06463919579982758,
+          "coverage": "direct"
+        },
+        {
+          "name": "Fwd Packet Length Min",
+          "imp": 0.05871500447392464,
+          "coverage": "direct"
+        },
+        {
+          "name": "Destination Port",
+          "imp": 0.05591290071606636,
+          "coverage": "direct"
+        },
+        {
+          "name": "Bwd Packet Length Std",
+          "imp": 0.05333618447184563,
+          "coverage": "direct"
+        },
+        {
+          "name": "Max Packet Length",
+          "imp": 0.03891485556960106,
+          "coverage": "direct"
+        },
+        {
+          "name": "Bwd IAT Max",
+          "imp": 0.036398421972990036,
+          "coverage": "direct"
+        },
+        {
+          "name": "Down/Up Ratio",
+          "imp": 0.0360955148935318,
+          "coverage": "computed"
+        },
+        {
+          "name": "Bwd Packet Length Max",
+          "imp": 0.032771408557891846,
+          "coverage": "direct"
+        },
+        {
+          "name": "Init_Win_bytes_forward",
+          "imp": 0.03270666301250458,
+          "coverage": "plugin"
+        },
+        {
+          "name": "Init_Win_bytes_backward",
+          "imp": 0.0308173019438982,
+          "coverage": "plugin"
+        },
+        {
+          "name": "RST Flag Count",
+          "imp": 0.02218802459537983,
+          "coverage": "direct"
+        },
+        {
+          "name": "ECE Flag Count",
+          "imp": 0.021778510883450508,
+          "coverage": "direct"
+        },
+        {
+          "name": "Fwd Packet Length Std",
+          "imp": 0.02138654515147209,
+          "coverage": "direct"
+        },
+        {
+          "name": "Packet Length Variance",
+          "imp": 0.01654721610248089,
+          "coverage": "computed"
+        },
+        {
+          "name": "Average Packet Size",
+          "imp": 0.01576772704720497,
+          "coverage": "computed"
+        },
+        {
+          "name": "Fwd Packet Length Mean",
+          "imp": 0.015576968900859356,
+          "coverage": "direct"
+        },
+        {
+          "name": "Min Packet Length",
+          "imp": 0.01432658638805151,
+          "coverage": "direct"
+        }
+      ],
+      "unavailable_features_ranked": [
+        {
+          "name": "Idle Min",
+          "importance": 0.004496301524341106,
+          "rank": 36
+        },
+        {
+          "name": "Active Mean",
+          "importance": 0.002318686107173562,
+          "rank": 46
+        },
+        {
+          "name": "Idle Max",
+          "importance": 0.00231153704226017,
+          "rank": 47
+        },
+        {
+          "name": "Idle Mean",
+          "importance": 0.0020597996190190315,
+          "rank": 51
+        },
+        {
+          "name": "Active Std",
+          "importance": 0.0016960521461442113,
+          "rank": 58
+        },
+        {
+          "name": "Active Max",
+          "importance": 0.0014815212925896049,
+          "rank": 61
+        },
+        {
+          "name": "Active Min",
+          "importance": 0.0014212238602340221,
+          "rank": 62
+        },
+        {
+          "name": "Idle Std",
+          "importance": 0.0011437470093369484,
+          "rank": 68
+        }
+      ]
+    }
+  }
+}

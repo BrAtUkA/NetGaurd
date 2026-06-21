@@ -1,0 +1,28 @@
+﻿# -- Web framework ------------------------------------------
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+websockets==15.0.1
+python-multipart==0.0.20
+
+# -- Database -----------------------------------------------
+motor==3.7.0
+pymongo==4.12.1
+
+# -- ML / Data ----------------------------------------------
+scikit-learn==1.8.0
+xgboost==2.1.4
+pandas==2.2.3
+numpy==2.2.5
+joblib==1.5.0
+imbalanced-learn==0.14.1
+optuna==4.8.0
+
+# -- Packet capture -----------------------------------------
+nfstream==6.6.0
+
+# -- Utilities ----------------------------------------------
+python-dotenv==1.1.0
+pydantic==2.11.4
+pydantic-settings==2.9.1
+httpx==0.28.1
+kaggle==1.7.4.5

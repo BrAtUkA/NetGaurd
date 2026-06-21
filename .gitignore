@@ -1,0 +1,85 @@
+# ───────────────────────────────── Secrets ─────────────────────────────────
+# Never commit real credentials. Only the *.example templates are tracked.
+.env
+**/.env
+!**/.env.example
+*.pem
+*.key
+*.p12
+kaggle.json
+**/kaggle.json
+
+# ───────────────────────────────── Python ──────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ──────────────────────────── Node / frontend build ────────────────────────
+node_modules/
+frontend/dist/
+dist/
+build/
+.vite/
+
+# ───────────────────────────────── Logs ────────────────────────────────────
+*.log
+pip_nfstream_log.txt
+backend/training_log_*.txt
+backend/benchmark_track_d.json
+
+# ─────────────────── Datasets (large / license-restricted) ─────────────────
+# CICIDS2017 ≈ 0.8 GB, CICIDS2018 ≈ 6.5 GB — fetch with setup/download_dataset.py
+backend/data/cicids2017/
+backend/data/cicids2018/
+# Real home-network packet captures (PERSONAL — your machine's traffic)
+backend/data/home_capture/
+# GeoLite2 / IPinfo MMDB databases (license-restricted, ~100 MB)
+*.mmdb
+backend/data/*.csv
+*.pcap
+*.pcapng
+
+# ─────────────────── ML artifacts (large / experimental) ───────────────────
+# Legacy training experiments — NOT used at runtime. The app loads models_c/
+# (production) and models_d/ (if fully trained), both small enough to commit.
+backend/app/ml/models/
+backend/app/ml/models_b/
+*.npz
+
+# ────────────────────────── Archives / snapshots ───────────────────────────
+*.zip
+.shared/
+.notincluded/
+
+# ───────────── Local-only project docs (contain real names / identity) ──────
+# Code-only public repo: keep proposals, journals, presentations, and design
+# references OUT. They embed student names, roll numbers, course + institution,
+# and compiled PDFs/DOCX that can't be text-scrubbed.
+_docs/
+.presentation/
+.presentation-ML/
+__initial_proposal*/
+__refined-firstplan*/
+_designv2/
+notes.md
+
+# ─────────────────────────── Editor / OS cruft ─────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# ───────────────────────── Tooling scratch / captures ──────────────────────
+.playwright-mcp/

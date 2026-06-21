@@ -1,0 +1,49 @@
+{
+  "track": "C",
+  "trained_at": "2026-05-09T07:19:19.964392+00:00",
+  "runtime_seconds": 297.09,
+  "dataset": {
+    "source": "CICIDS2017 (full) + CIC-IDS2018 (all 10 days)",
+    "sample_per_file_2018": 250000,
+    "tuning_slice_fraction": 0.03
+  },
+  "balancing": {
+    "benign_cap": 300000,
+    "attack_cap": 50000,
+    "smote_floor": 5000,
+    "infiltration_target": 1000
+  },
+  "augmentation": {
+    "noise_std_fraction": 0.05,
+    "noise_aug_copies": 1
+  },
+  "rare_class_boosts": {
+    "BruteForce": 2.0,
+    "WebAttack": 3.0,
+    "Bot": 3.0,
+    "Infiltration": 2.0
+  },
+  "tuned_xgb_params": {
+    "n_estimators": 150,
+    "max_depth": 8,
+    "learning_rate": 0.22802664720878427,
+    "subsample": 0.6897852842146616,
+    "colsample_bytree": 0.8120822140461363,
+    "min_child_weight": 4,
+    "gamma": 0.01246492248764676,
+    "reg_alpha": 1.6493481170873632,
+    "reg_lambda": 2.59824576380178
+  },
+  "n_features": 69,
+  "n_classes": 8,
+  "class_names": [
+    "BENIGN",
+    "Bot",
+    "BruteForce",
+    "DDoS",
+    "DoS",
+    "Infiltration",
+    "PortScan",
+    "WebAttack"
+  ]
+}

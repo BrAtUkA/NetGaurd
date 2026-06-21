@@ -1,0 +1,67 @@
+{
+  "calibration_slice_size": 135436,
+  "xgboost_multi": {
+    "accuracy": 0.78265,
+    "f1_macro": 0.815121,
+    "f1_weighted": 0.85753,
+    "f1_binary_collapsed": 0.595759,
+    "training_seconds": 14.95,
+    "per_class": {
+      "BENIGN": {
+        "precision": 0.999692,
+        "recall": 0.741422,
+        "f1-score": 0.851402,
+        "support": 113722.0
+      },
+      "Bot": {
+        "precision": 0.943076,
+        "recall": 0.9991,
+        "f1-score": 0.97028,
+        "support": 1111.0
+      },
+      "BruteForce": {
+        "precision": 0.982402,
+        "recall": 0.998947,
+        "f1-score": 0.990605,
+        "support": 950.0
+      },
+      "DDoS": {
+        "precision": 0.994219,
+        "recall": 1.0,
+        "f1-score": 0.997101,
+        "support": 6363.0
+      },
+      "DoS": {
+        "precision": 0.985455,
+        "recall": 0.999491,
+        "f1-score": 0.992423,
+        "support": 7863.0
+      },
+      "Infiltration": {
+        "precision": 0.08243,
+        "recall": 0.991261,
+        "f1-score": 0.152204,
+        "support": 2632.0
+      },
+      "PortScan": {
+        "precision": 0.989107,
+        "recall": 0.999633,
+        "f1-score": 0.994342,
+        "support": 2725.0
+      },
+      "WebAttack": {
+        "precision": 0.403509,
+        "recall": 0.985714,
+        "f1-score": 0.572614,
+        "support": 70.0
+      }
+    }
+  },
+  "xgboost_binary": {
+    "accuracy": 0.965474,
+    "precision": 0.868565,
+    "recall": 0.924565,
+    "f1": 0.89569,
+    "training_seconds": 2.77
+  }
+}
